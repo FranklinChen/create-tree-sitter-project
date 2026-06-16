@@ -1,0 +1,28 @@
+{
+  "name": "tree-sitter-re2c-demo",
+  "version": "0.1.0",
+  "description": "A tree-sitter grammar",
+  "main": "bindings/node",
+  "types": "bindings/node",
+  "keywords": [
+    "tree-sitter",
+    "parser",
+    "re2c_demo"
+  ],
+  "tree-sitter": [
+    {
+      "scope": "source.re2c_demo",
+      "file-types": [
+        "re2c_demo"
+      ]
+    }
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "node-addon-api": "^8.5.0",
+    "node-gyp-build": "^4.8.4"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.26.7"
+  }
+}
